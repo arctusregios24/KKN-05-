@@ -1,7 +1,3 @@
-[index.html](https://github.com/user-attachments/files/31065707/index.html)
-
-# KKN-05-
-<!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
